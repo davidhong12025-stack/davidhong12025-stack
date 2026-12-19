@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=200&section=header&text=Hi%2C%20I'm%20USERNAME&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Builder&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:2f81f7&height=200&section=header&text=Hi%2C%20I'm%20ARDIANSYAH%20PUTRA&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Learner%20%7C%20Builder&descAlignY=58&descSize=18" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;I+love+building+cool+things;Always+learning+something+new" alt="Typing SVG" />
 
@@ -38,10 +38,10 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=davidhong12025-stack&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=davidhong12025-stack&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=davidhong12025-stack&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -51,9 +51,9 @@
 
 | Project | Description | Tech |
 | --- | --- | --- |
-| [Project 1](https://github.com/USERNAME/repo1) | One-line description | `Python` |
-| [Project 2](https://github.com/USERNAME/repo2) | One-line description | `React` |
-| [Project 3](https://github.com/USERNAME/repo3) | One-line description | `JavaScript` |
+| [Project 1](https://github.com/davidhong12025-stack/repo1) | One-line description | `Python` |
+| [Project 2](https://github.com/davidhong12025-stack/repo2) | One-line description | `React` |
+| [Project 3](https://github.com/davidhong12025-stack/repo3) | One-line description | `JavaScript` |
 
 ---
 
